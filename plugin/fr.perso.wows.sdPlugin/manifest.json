@@ -1,0 +1,221 @@
+{
+  "Name": "WoWs Deck",
+  "Version": "0.7.2.0",
+  "Author": "Perso",
+  "Description": "État des consommables sur les touches",
+  "Category": "WoWs Deck",
+  "CategoryIcon": "icon",
+  "UUID": "fr.perso.wows",
+  "SDKVersion": 2,
+  "Icon": "icon",
+  "CodePath": "plugin.mjs",
+  "Nodejs": {
+    "Version": "24"
+  },
+  "Software": {
+    "MinimumVersion": "7.1"
+  },
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Actions": [
+    {
+      "UUID": "fr.perso.wows.type0",
+      "Name": "Contrôle des avaries",
+      "Icon": "icones/type0",
+      "States": [
+        {
+          "Image": "icon"
+        }
+      ]
+    },
+    {
+      "UUID": "fr.perso.wows.type8",
+      "Name": "Équipe de réparation",
+      "Icon": "icones/type8",
+      "States": [
+        {
+          "Image": "icon"
+        }
+      ]
+    },
+    {
+      "UUID": "fr.perso.wows.type10",
+      "Name": "Recherche hydroacoustique",
+      "Icon": "icones/type10",
+      "States": [
+        {
+          "Image": "icon"
+        }
+      ]
+    },
+    {
+      "UUID": "fr.perso.wows.type12",
+      "Name": "Radar de surveillance",
+      "Icon": "icones/type12",
+      "States": [
+        {
+          "Image": "icon"
+        }
+      ]
+    },
+    {
+      "UUID": "fr.perso.wows.type6",
+      "Name": "Générateur de fumée",
+      "Icon": "icones/type6",
+      "States": [
+        {
+          "Image": "icon"
+        }
+      ]
+    },
+    {
+      "UUID": "fr.perso.wows.type65",
+      "Name": "Coordination d'armes auxiliaires et torpilles",
+      "Icon": "icones/type65",
+      "States": [
+        {
+          "Image": "icon"
+        }
+      ]
+    },
+    {
+      "UUID": "fr.perso.wows.type3",
+      "Name": "Boost du moteur",
+      "Icon": "icones/type3",
+      "States": [
+        {
+          "Image": "icon"
+        }
+      ]
+    },
+    {
+      "UUID": "fr.perso.wows.avions",
+      "Name": "Avions",
+      "Icon": "icones/avions",
+      "States": [
+        {
+          "Image": "icon"
+        }
+      ]
+    },
+    {
+      "UUID": "fr.perso.wows.type4",
+      "Name": "Recharge batterie principale",
+      "Icon": "icones/type4",
+      "States": [
+        {
+          "Image": "icon"
+        }
+      ]
+    },
+    {
+      "UUID": "fr.perso.wows.type11",
+      "Name": "Recharge des torpilles",
+      "Icon": "icones/type11",
+      "States": [
+        {
+          "Image": "icon"
+        }
+      ]
+    },
+    {
+      "UUID": "fr.perso.wows.type42",
+      "Name": "Surveillance sous-marine",
+      "Icon": "icones/type42",
+      "States": [
+        {
+          "Image": "icon"
+        }
+      ]
+    },
+    {
+      "UUID": "fr.perso.wows.type36",
+      "Name": "Hydrophone",
+      "Icon": "icones/type36",
+      "States": [
+        {
+          "Image": "icon"
+        }
+      ]
+    },
+    {
+      "UUID": "fr.perso.wows.type37",
+      "Name": "Gouvernails améliorés",
+      "Icon": "icones/type37",
+      "States": [
+        {
+          "Image": "icon"
+        }
+      ]
+    },
+    {
+      "UUID": "fr.perso.wows.type38",
+      "Name": "Batterie de réserve",
+      "Icon": "icones/type38",
+      "States": [
+        {
+          "Image": "icon"
+        }
+      ]
+    },
+    {
+      "UUID": "fr.perso.wows.fond",
+      "Name": "Fond (incendie et inondation)",
+      "Icon": "icones/fond",
+      "Tooltip": "Pour les emplacements vides : affiche le feu et l'eau. Hors combat, un appui montre les animations.",
+      "States": [
+        {
+          "Image": "icon"
+        }
+      ]
+    },
+    {
+      "UUID": "fr.perso.wows.type2",
+      "Name": "Coordination d'armes auxiliaires et torpilles (ancienne touche)",
+      "Icon": "icones/type65",
+      "States": [
+        {
+          "Image": "icon"
+        }
+      ],
+      "VisibleInActionsList": false
+    },
+    {
+      "UUID": "fr.perso.wows.consommable",
+      "Name": "Consommable de la colonne",
+      "Icon": "icon",
+      "States": [
+        {
+          "Image": "icon"
+        }
+      ],
+      "VisibleInActionsList": false
+    },
+    {
+      "UUID": "fr.perso.wows.type1",
+      "Name": "Avions (ancienne touche)",
+      "Icon": "icones/avions",
+      "VisibleInActionsList": false,
+      "States": [
+        {
+          "Image": "icon"
+        }
+      ]
+    },
+    {
+      "UUID": "fr.perso.wows.type9",
+      "Name": "Avions (ancienne touche)",
+      "Icon": "icones/avions",
+      "VisibleInActionsList": false,
+      "States": [
+        {
+          "Image": "icon"
+        }
+      ]
+    }
+  ]
+}

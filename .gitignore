@@ -1,0 +1,7 @@
+etat.json
+*.log
+*.pyc
+__pycache__/
+sauvegardes/
+*.unbound
+*.tgz
