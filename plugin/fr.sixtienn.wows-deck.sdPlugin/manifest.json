@@ -1,13 +1,13 @@
 {
   "Name": "WoWs Deck",
-  "Version": "0.7.2.0",
+  "Version": "0.9.0.0",
   "Author": "Perso",
-  "Description": "État des consommables sur les touches",
+  "Description": "État des consommables sur les touches (Consumable status on the keys)",
   "Category": "WoWs Deck",
-  "CategoryIcon": "icon",
-  "UUID": "fr.perso.wows",
+  "CategoryIcon": "icones/categorie",
+  "UUID": "fr.sixtienn.wows-deck",
   "SDKVersion": 2,
-  "Icon": "icon",
+  "Icon": "icones/plugin",
   "CodePath": "plugin.mjs",
   "Nodejs": {
     "Version": "24"
@@ -23,8 +23,8 @@
   ],
   "Actions": [
     {
-      "UUID": "fr.perso.wows.type0",
-      "Name": "Contrôle des avaries",
+      "UUID": "fr.sixtienn.wows-deck.type0",
+      "Name": "Contrôle des avaries (Damage Control Party)",
       "Icon": "icones/type0",
       "States": [
         {
@@ -33,8 +33,8 @@
       ]
     },
     {
-      "UUID": "fr.perso.wows.type8",
-      "Name": "Équipe de réparation",
+      "UUID": "fr.sixtienn.wows-deck.type8",
+      "Name": "Équipe de réparation (Repair Party)",
       "Icon": "icones/type8",
       "States": [
         {
@@ -43,8 +43,8 @@
       ]
     },
     {
-      "UUID": "fr.perso.wows.type10",
-      "Name": "Recherche hydroacoustique",
+      "UUID": "fr.sixtienn.wows-deck.type10",
+      "Name": "Recherche hydroacoustique (Hydroacoustic Search)",
       "Icon": "icones/type10",
       "States": [
         {
@@ -53,8 +53,8 @@
       ]
     },
     {
-      "UUID": "fr.perso.wows.type12",
-      "Name": "Radar de surveillance",
+      "UUID": "fr.sixtienn.wows-deck.type12",
+      "Name": "Radar de surveillance (Surveillance Radar)",
       "Icon": "icones/type12",
       "States": [
         {
@@ -63,8 +63,8 @@
       ]
     },
     {
-      "UUID": "fr.perso.wows.type6",
-      "Name": "Générateur de fumée",
+      "UUID": "fr.sixtienn.wows-deck.type6",
+      "Name": "Générateur de fumée (Smoke Generator)",
       "Icon": "icones/type6",
       "States": [
         {
@@ -73,8 +73,8 @@
       ]
     },
     {
-      "UUID": "fr.perso.wows.type65",
-      "Name": "Coordination d'armes auxiliaires et torpilles",
+      "UUID": "fr.sixtienn.wows-deck.type65",
+      "Name": "Coordination d'armes auxiliaires et torpilles (Auxiliary and Torpedo Weaponry Coordination)",
       "Icon": "icones/type65",
       "States": [
         {
@@ -83,8 +83,8 @@
       ]
     },
     {
-      "UUID": "fr.perso.wows.type3",
-      "Name": "Boost du moteur",
+      "UUID": "fr.sixtienn.wows-deck.type3",
+      "Name": "Boost du moteur (Engine Boost)",
       "Icon": "icones/type3",
       "States": [
         {
@@ -93,8 +93,8 @@
       ]
     },
     {
-      "UUID": "fr.perso.wows.avions",
-      "Name": "Avions",
+      "UUID": "fr.sixtienn.wows-deck.avions",
+      "Name": "Avions (Aircraft)",
       "Icon": "icones/avions",
       "States": [
         {
@@ -103,8 +103,8 @@
       ]
     },
     {
-      "UUID": "fr.perso.wows.type4",
-      "Name": "Recharge batterie principale",
+      "UUID": "fr.sixtienn.wows-deck.type4",
+      "Name": "Recharge batterie principale (Main Battery Reload Booster)",
       "Icon": "icones/type4",
       "States": [
         {
@@ -113,8 +113,8 @@
       ]
     },
     {
-      "UUID": "fr.perso.wows.type11",
-      "Name": "Recharge des torpilles",
+      "UUID": "fr.sixtienn.wows-deck.type11",
+      "Name": "Recharge des torpilles (Torpedo Reload Booster)",
       "Icon": "icones/type11",
       "States": [
         {
@@ -123,8 +123,8 @@
       ]
     },
     {
-      "UUID": "fr.perso.wows.type42",
-      "Name": "Surveillance sous-marine",
+      "UUID": "fr.sixtienn.wows-deck.type42",
+      "Name": "Surveillance sous-marine (Submarine Surveillance)",
       "Icon": "icones/type42",
       "States": [
         {
@@ -133,7 +133,7 @@
       ]
     },
     {
-      "UUID": "fr.perso.wows.type36",
+      "UUID": "fr.sixtienn.wows-deck.type36",
       "Name": "Hydrophone",
       "Icon": "icones/type36",
       "States": [
@@ -143,8 +143,8 @@
       ]
     },
     {
-      "UUID": "fr.perso.wows.type37",
-      "Name": "Gouvernails améliorés",
+      "UUID": "fr.sixtienn.wows-deck.type37",
+      "Name": "Gouvernails améliorés (Enhanced Rudder Gears)",
       "Icon": "icones/type37",
       "States": [
         {
@@ -153,8 +153,8 @@
       ]
     },
     {
-      "UUID": "fr.perso.wows.type38",
-      "Name": "Batterie de réserve",
+      "UUID": "fr.sixtienn.wows-deck.type38",
+      "Name": "Batterie de réserve (Reserve Battery Unit)",
       "Icon": "icones/type38",
       "States": [
         {
@@ -163,10 +163,10 @@
       ]
     },
     {
-      "UUID": "fr.perso.wows.fond",
-      "Name": "Fond (incendie et inondation)",
+      "UUID": "fr.sixtienn.wows-deck.fond",
+      "Name": "Fond, incendie et inondation (Background, Fire and Flooding)",
       "Icon": "icones/fond",
-      "Tooltip": "Pour les emplacements vides : affiche le feu et l'eau. Hors combat, un appui montre les animations.",
+      "Tooltip": "Pour les emplacements vides : affiche le feu et l'eau. Hors combat, un appui montre les animations. (For empty slots: shows fire and flooding. Out of battle, a press previews the animations.)",
       "States": [
         {
           "Image": "icon"
@@ -174,7 +174,7 @@
       ]
     },
     {
-      "UUID": "fr.perso.wows.type2",
+      "UUID": "fr.sixtienn.wows-deck.type2",
       "Name": "Coordination d'armes auxiliaires et torpilles (ancienne touche)",
       "Icon": "icones/type65",
       "States": [
@@ -185,7 +185,7 @@
       "VisibleInActionsList": false
     },
     {
-      "UUID": "fr.perso.wows.consommable",
+      "UUID": "fr.sixtienn.wows-deck.consommable",
       "Name": "Consommable de la colonne",
       "Icon": "icon",
       "States": [
@@ -196,7 +196,7 @@
       "VisibleInActionsList": false
     },
     {
-      "UUID": "fr.perso.wows.type1",
+      "UUID": "fr.sixtienn.wows-deck.type1",
       "Name": "Avions (ancienne touche)",
       "Icon": "icones/avions",
       "VisibleInActionsList": false,
@@ -207,7 +207,7 @@
       ]
     },
     {
-      "UUID": "fr.perso.wows.type9",
+      "UUID": "fr.sixtienn.wows-deck.type9",
       "Name": "Avions (ancienne touche)",
       "Icon": "icones/avions",
       "VisibleInActionsList": false,

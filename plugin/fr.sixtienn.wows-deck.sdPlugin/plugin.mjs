@@ -17,7 +17,7 @@ ps.on("error", () => {});
 ps.stdin.on("error", () => {});
 
 // Vide = mode simulation. Sinon, chemin du JSON écrit par le mod, ex. "C:/temp/wows_etat.json"
-const STATE_FILE = "C:/Program Files (x86)/Steam/steamapps/common/World of Warships/bin/13699633/res_mods/PnFMods/StreamDeck/etat.json";
+const STATE_FILE = "C:/Program Files (x86)/Steam/steamapps/common/World of Warships/bin/13699633/res_mods/PnFMods/WoWs Deck/etat.json";
 
 // Noms affichés, par numéro de type du jeu (1 ou 2 lignes)
 const NOMS = {
@@ -202,9 +202,9 @@ ws.onclose = () => process.exit(0);
 ws.onmessage = ({ data }) => {
   const m = JSON.parse(data);
   if (m.event === "willAppear") {
-    // actions "fr.perso.wows.type<numéro>" : un consommable précis ; "fr.perso.wows.consommable" : par colonne
+    // actions "fr.sixtienn.wows-deck.type<numéro>" : un consommable précis ; "fr.sixtienn.wows-deck.consommable" : par colonne
     const type = Number(/\.type(\d+)$/.exec(m.action)?.[1] ?? NaN);
-    // "fr.perso.wows.fond" : aucun consommable, seulement le fond animé
+    // "fr.sixtienn.wows-deck.fond" : aucun consommable, seulement le fond animé
     const types = m.action.endsWith(".fond") ? [] : m.action.endsWith(".avions") ? AVIONS : Number.isNaN(type) ? null : GROUPES[type] ?? [type];
     keys.set(m.context, { types, slot: m.payload.coordinates?.column ?? 0, ligne: m.payload.coordinates?.row ?? 0, last: "" });
   }
