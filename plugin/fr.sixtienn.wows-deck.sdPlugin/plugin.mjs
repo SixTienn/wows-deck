@@ -17,7 +17,7 @@ ps.on("error", () => {});
 ps.stdin.on("error", () => {});
 
 // Vide = mode simulation. Sinon, chemin du JSON écrit par le mod, ex. "C:/temp/wows_etat.json"
-const STATE_FILE = "C:/Program Files (x86)/Steam/steamapps/common/World of Warships/bin/13699633/res_mods/PnFMods/WoWs Deck/etat.json";
+const STATE_FILE = "<MOD PATH>";
 
 // Noms affichés, par numéro de type du jeu (1 ou 2 lignes)
 const NOMS = {
