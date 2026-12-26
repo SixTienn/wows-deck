@@ -29,10 +29,10 @@ Personal project, not affiliated with Wargaming or Elgato.
 1. Close the game and Stream Deck.
 2. Copy `mod/PnFMods` into `World of Warships\bin\<number>\res_mods\`, using the highest number.
 3. Copy `plugin/fr.sixtienn.wows-deck.sdPlugin` into `%appdata%\Elgato\StreamDeck\Plugins\`.
-4. Open `plugin.mjs` in the plugin folder with a text editor. `STATE_FILE` must point to the `etat.json` file in the game files. Replace `<number>` with the same number as in step 2, adapt the start of the path if your game is installed elsewhere, and keep the forward slashes `/`:
+4. Open `plugin.mjs` in the plugin folder with a text editor. `STATE_FILE` must point to the `etat.json` file in the game files. Replace `<number>` with the same number as in step 2, and put the folder where the game is installed in front of this path (it depends on whether you use Steam or the Wargaming launcher). Keep the forward slashes `/`:
 
-   ```js
-   const STATE_FILE = "C:/Program Files (x86)/Steam/steamapps/common/World of Warships/bin/<number>/res_mods/PnFMods/WoWs Deck/etat.json";
+   ```text
+   World of Warships/bin/<number>/res_mods/PnFMods/WoWs Deck/etat.json
    ```
 
 5. Start Stream Deck, then the game.
@@ -70,10 +70,10 @@ Projet personnel, sans lien avec Wargaming ni Elgato.
 1. Fermez le jeu et Stream Deck.
 2. Copiez `mod/PnFMods` dans `World of Warships\bin\<numéro>\res_mods\`, en prenant le numéro le plus grand.
 3. Copiez `plugin/fr.sixtienn.wows-deck.sdPlugin` dans `%appdata%\Elgato\StreamDeck\Plugins\`.
-4. Ouvrez `plugin.mjs`, dans le dossier du plugin, avec un éditeur de texte. `STATE_FILE` doit pointer vers le fichier `etat.json` dans les fichiers du jeu. Remplacez `<numéro>` par le même numéro qu'à l'étape 2, adaptez le début du chemin si votre jeu est installé ailleurs, et gardez les barres `/` :
+4. Ouvrez `plugin.mjs`, dans le dossier du plugin, avec un éditeur de texte. `STATE_FILE` doit pointer vers le fichier `etat.json` dans les fichiers du jeu. Remplacez `<numéro>` par le même numéro qu'à l'étape 2, et mettez devant ce chemin le dossier où le jeu est installé (il dépend de Steam ou du launcher Wargaming). Gardez les barres `/` :
 
-   ```js
-   const STATE_FILE = "C:/Program Files (x86)/Steam/steamapps/common/World of Warships/bin/<numéro>/res_mods/PnFMods/WoWs Deck/etat.json";
+   ```text
+   World of Warships/bin/<numéro>/res_mods/PnFMods/WoWs Deck/etat.json
    ```
 
 5. Lancez Stream Deck, puis le jeu.
